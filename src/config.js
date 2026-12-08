@@ -1,0 +1,1 @@
+export const CONFIG = Object.freeze({name:'ranslationParity',network:'Studionet',chainId:61999,rpc:'https://studio.genlayer.com/api',address:'0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1',studio:'https://studio.genlayer.com',explorer:'https://explorer-studio.genlayer.com',demo:'forum-demo'});

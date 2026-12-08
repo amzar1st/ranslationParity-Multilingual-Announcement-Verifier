@@ -1,0 +1,42 @@
+[
+  {
+    "method": "deploy",
+    "hash": "0x16e1fb161ba9ef92fd98609c9cf57940e923937f70737001fbbfbd4b56f7be7f",
+    "expectFailure": false
+  },
+  {
+    "method": "register",
+    "hash": "0x78985d10620dd04fec78d946441a5d13fac9492d7a6409b1aca3232a7c6f5b48",
+    "expectFailure": false
+  },
+  {
+    "method": "compare-v1",
+    "hash": "0xf0ed6d8a2eb205d1a0cded02ec32aae5ab1f6699cdc95c4e82660bd6c168de43",
+    "expectFailure": false
+  },
+  {
+    "method": "revise-v2",
+    "hash": "0x88e69e32c5b898bab4fb93cf63f9d26f7ba08c3107498d5faf82784d030ff9f4",
+    "expectFailure": false
+  },
+  {
+    "method": "compare-v2-rejected-quote",
+    "hash": "0x2ac98fba2294127eb07721f76dbfd3a13c4b9f9294c546e835683b279f18a0a7",
+    "expectFailure": true
+  },
+  {
+    "method": "compare-v1-overwrite-rejected",
+    "hash": "0x8cdcff5fabb36557d1f4f3b0b22384e50f09f985b31034fffc0dfff650dcc1ee",
+    "expectFailure": true
+  },
+  {
+    "method": "compare-v2",
+    "hash": "0x58b0a5cc7ac16ab133896fa0cd1bf692f552d6fe4891a90264485083be462a35",
+    "expectFailure": false
+  },
+  {
+    "method": "unauthorized-revision-rejected",
+    "hash": "0x9ac9258ce0442925d36229496ad5a75d1e8c0e3ba3374aefa7e148bc118252b4",
+    "expectFailure": true
+  }
+]

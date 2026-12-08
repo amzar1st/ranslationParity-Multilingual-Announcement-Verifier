@@ -1,0 +1,270 @@
+{
+  "announcement": {
+    "id": "forum-demo",
+    "publisher": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c",
+    "revision_count": 2,
+    "title": "Community Innovation Forum"
+  },
+  "revisions": [
+    {
+      "evidence": {
+        "en": {
+          "paragraphs": [
+            "Community Innovation Forum — publisher demonstration fixture",
+            "Registration closes on 15 January 2027 at 17:00 UTC.",
+            "Admission costs EUR 20 per person, including all fees.",
+            "Applicants must be aged 18 or older. Residents of any country may register.",
+            "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC.",
+            "The organizer will provide live captions and publish the session recording within seven days."
+          ],
+          "sha256": "9e3aaf00b6b8e4fa971a33398c85427003867dcce7248065579796d392a66ed6",
+          "url": "https://raw.githubusercontent.com/amzar1st/ranslationParity-Multilingual-Announcement-Verifier/9137ffd005b6fdf48ea59d81ebe5fe73226999a4/public/original-en.txt"
+        },
+        "es": {
+          "paragraphs": [
+            "Foro de Innovación Comunitaria — documento de demostración del editor",
+            "La inscripción cierra el 20 de enero de 2027 a las 17:00 UTC.",
+            "La entrada cuesta 20 EUR por persona, con todas las tasas incluidas.",
+            "Los solicitantes deben tener al menos 18 años. Pueden inscribirse residentes de cualquier país.",
+            "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC.",
+            "El organizador proporcionará subtítulos en directo y publicará la grabación de la sesión en un plazo de siete días."
+          ],
+          "sha256": "d95f41ff49b7435a398ffc206cf159e931b2b4b544bb5534c992aa3dffd25dc4",
+          "url": "https://raw.githubusercontent.com/amzar1st/ranslationParity-Multilingual-Announcement-Verifier/9137ffd005b6fdf48ea59d81ebe5fe73226999a4/public/translation-es.txt"
+        }
+      },
+      "evidence_hash": "7c8e42197e4450c1177629ddd6be06a4685475dc6c9d91816ba3f466db065ede",
+      "report": {
+        "evidence_hash": "7c8e42197e4450c1177629ddd6be06a4685475dc6c9d91816ba3f466db065ede",
+        "findings": [
+          {
+            "category": "DEADLINES",
+            "en": [
+              {
+                "paragraph": 2,
+                "quote": "Registration closes on 15 January 2027 at 17:00 UTC."
+              },
+              {
+                "paragraph": 5,
+                "quote": "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 2,
+                "quote": "La inscripción cierra el 20 de enero de 2027 a las 17:00 UTC."
+              },
+              {
+                "paragraph": 5,
+                "quote": "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC."
+              }
+            ],
+            "outcome": "MATERIAL_DIFFERENCE",
+            "reason": "Registration closing date differs: English says 15 January 2027, Spanish says 20 January 2027. Refund deadline (10 January 2027) is identical on both sides."
+          },
+          {
+            "category": "PRICES",
+            "en": [
+              {
+                "paragraph": 3,
+                "quote": "Admission costs EUR 20 per person, including all fees."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 3,
+                "quote": "La entrada cuesta 20 EUR por persona, con todas las tasas incluidas."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both sides state EUR 20 per person including all fees."
+          },
+          {
+            "category": "ELIGIBILITY",
+            "en": [
+              {
+                "paragraph": 4,
+                "quote": "Applicants must be aged 18 or older. Residents of any country may register."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 4,
+                "quote": "Los solicitantes deben tener al menos 18 años. Pueden inscribirse residentes de cualquier país."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both sides require age 18 or older and allow residents of any country."
+          },
+          {
+            "category": "REFUNDS",
+            "en": [
+              {
+                "paragraph": 5,
+                "quote": "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 5,
+                "quote": "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both sides offer a full refund for cancellations received by 10 January 2027 at 17:00 UTC."
+          },
+          {
+            "category": "COMMITMENTS",
+            "en": [
+              {
+                "paragraph": 6,
+                "quote": "The organizer will provide live captions and publish the session recording within seven days."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 6,
+                "quote": "El organizador proporcionará subtítulos en directo y publicará la grabación de la sesión en un plazo de siete días."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both sides state the organizer will provide live captions and publish the session recording within seven days."
+          }
+        ],
+        "outcome": "MATERIAL_DIFFERENCE",
+        "policy": "EN_ES_CHECKLIST_V1"
+      },
+      "revision": 1
+    },
+    {
+      "evidence": {
+        "en": {
+          "paragraphs": [
+            "Community Innovation Forum — publisher demonstration fixture",
+            "Registration closes on 15 January 2027 at 17:00 UTC.",
+            "Admission costs EUR 20 per person, including all fees.",
+            "Applicants must be aged 18 or older. Residents of any country may register.",
+            "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC.",
+            "The organizer will provide live captions and publish the session recording within seven days."
+          ],
+          "sha256": "9e3aaf00b6b8e4fa971a33398c85427003867dcce7248065579796d392a66ed6",
+          "url": "https://raw.githubusercontent.com/amzar1st/ranslationParity-Multilingual-Announcement-Verifier/9137ffd005b6fdf48ea59d81ebe5fe73226999a4/public/original-en.txt"
+        },
+        "es": {
+          "paragraphs": [
+            "Foro de Innovación Comunitaria — documento de demostración del editor",
+            "La inscripción cierra el 15 de enero de 2027 a las 17:00 UTC.",
+            "La entrada cuesta 20 EUR por persona, con todas las tasas incluidas.",
+            "Los solicitantes deben tener al menos 18 años. Pueden inscribirse residentes de cualquier país.",
+            "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC.",
+            "El organizador proporcionará subtítulos en directo y publicará la grabación de la sesión en un plazo de siete días."
+          ],
+          "sha256": "8eb3a9ede47d6660b8155f44408e68cfb3ea82a54ce567f6176b8c94bce4fefa",
+          "url": "https://raw.githubusercontent.com/amzar1st/ranslationParity-Multilingual-Announcement-Verifier/9137ffd005b6fdf48ea59d81ebe5fe73226999a4/public/corrected-es.txt"
+        }
+      },
+      "evidence_hash": "8eb962172241440a9ab047a9ec78d5b80dc51090eed405a3c20fa7598853b4bf",
+      "report": {
+        "evidence_hash": "8eb962172241440a9ab047a9ec78d5b80dc51090eed405a3c20fa7598853b4bf",
+        "findings": [
+          {
+            "category": "DEADLINES",
+            "en": [
+              {
+                "paragraph": 2,
+                "quote": "Registration closes on 15 January 2027 at 17:00 UTC."
+              },
+              {
+                "paragraph": 5,
+                "quote": "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 2,
+                "quote": "La inscripción cierra el 15 de enero de 2027 a las 17:00 UTC."
+              },
+              {
+                "paragraph": 5,
+                "quote": "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both documents state the exact same registration closing deadline and cancellation refund deadline with matching dates and times."
+          },
+          {
+            "category": "PRICES",
+            "en": [
+              {
+                "paragraph": 3,
+                "quote": "Admission costs EUR 20 per person, including all fees."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 3,
+                "quote": "La entrada cuesta 20 EUR por persona, con todas las tasas incluidas."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both documents state identical pricing terms of EUR 20 per person including all fees."
+          },
+          {
+            "category": "ELIGIBILITY",
+            "en": [
+              {
+                "paragraph": 4,
+                "quote": "Applicants must be aged 18 or older. Residents of any country may register."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 4,
+                "quote": "Los solicitantes deben tener al menos 18 años. Pueden inscribirse residentes de cualquier país."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both documents specify the same eligibility rules regarding age (18 or older) and residency (any country)."
+          },
+          {
+            "category": "REFUNDS",
+            "en": [
+              {
+                "paragraph": 5,
+                "quote": "A full refund is available for cancellations received by 10 January 2027 at 17:00 UTC."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 5,
+                "quote": "Se ofrece un reembolso completo para las cancelaciones recibidas hasta el 10 de enero de 2027 a las 17:00 UTC."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both documents contain identical refund terms regarding cancellations received by the specified deadline."
+          },
+          {
+            "category": "COMMITMENTS",
+            "en": [
+              {
+                "paragraph": 6,
+                "quote": "The organizer will provide live captions and publish the session recording within seven days."
+              }
+            ],
+            "es": [
+              {
+                "paragraph": 6,
+                "quote": "El organizador proporcionará subtítulos en directo y publicará la grabación de la sesión en un plazo de siete días."
+              }
+            ],
+            "outcome": "CONSISTENT",
+            "reason": "Both documents specify identical organizer commitments regarding live captions and publishing session recordings within seven days."
+          }
+        ],
+        "outcome": "CONSISTENT",
+        "policy": "EN_ES_CHECKLIST_V1"
+      },
+      "revision": 2
+    }
+  ]
+}

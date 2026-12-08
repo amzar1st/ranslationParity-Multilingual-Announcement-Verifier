@@ -1,0 +1,179 @@
+{
+  "project": "ranslationParity",
+  "network": "Studionet",
+  "chainId": 61999,
+  "contract": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+  "studio": "https://studio.genlayer.com/contracts?import-contract=0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+  "verifiedAt": "2026-12-08T14:10:27.725Z",
+  "sourceSha256": "c08043c49b4d2d7f03063ade8b0a86398b1dbca783b29fe4eed9bcce405bf831",
+  "checks": {
+    "sourceMatches": true,
+    "hashesMatch": true,
+    "quotesGrounded": true,
+    "transactionsFinalized": true,
+    "normalConsensus": true
+  },
+  "transactions": [
+    {
+      "method": "deploy",
+      "hash": "0x16e1fb161ba9ef92fd98609c9cf57940e923937f70737001fbbfbd4b56f7be7f",
+      "expectFailure": false,
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "SUCCESS",
+      "error": null,
+      "votes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x16e1fb161ba9ef92fd98609c9cf57940e923937f70737001fbbfbd4b56f7be7f"
+    },
+    {
+      "method": "register",
+      "hash": "0x78985d10620dd04fec78d946441a5d13fac9492d7a6409b1aca3232a7c6f5b48",
+      "expectFailure": false,
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "SUCCESS",
+      "error": null,
+      "votes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x78985d10620dd04fec78d946441a5d13fac9492d7a6409b1aca3232a7c6f5b48"
+    },
+    {
+      "method": "compare-v1",
+      "hash": "0xf0ed6d8a2eb205d1a0cded02ec32aae5ab1f6699cdc95c4e82660bd6c168de43",
+      "expectFailure": false,
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "SUCCESS",
+      "error": null,
+      "votes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0xf0ed6d8a2eb205d1a0cded02ec32aae5ab1f6699cdc95c4e82660bd6c168de43"
+    },
+    {
+      "method": "revise-v2",
+      "hash": "0x88e69e32c5b898bab4fb93cf63f9d26f7ba08c3107498d5faf82784d030ff9f4",
+      "expectFailure": false,
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "SUCCESS",
+      "error": null,
+      "votes": [
+        "IDLE",
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x88e69e32c5b898bab4fb93cf63f9d26f7ba08c3107498d5faf82784d030ff9f4"
+    },
+    {
+      "method": "compare-v2-rejected-quote",
+      "hash": "0x2ac98fba2294127eb07721f76dbfd3a13c4b9f9294c546e835683b279f18a0a7",
+      "expectFailure": true,
+      "status": "FINALIZED",
+      "phase": "failed",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "ERROR",
+      "error": "ValueError: Quote not in committed paragraph",
+      "votes": [
+        "DISAGREE",
+        "DISAGREE",
+        "DISAGREE",
+        "DISAGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x2ac98fba2294127eb07721f76dbfd3a13c4b9f9294c546e835683b279f18a0a7"
+    },
+    {
+      "method": "compare-v1-overwrite-rejected",
+      "hash": "0x8cdcff5fabb36557d1f4f3b0b22384e50f09f985b31034fffc0dfff650dcc1ee",
+      "expectFailure": true,
+      "status": "FINALIZED",
+      "phase": "failed",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "ERROR",
+      "error": "ValueError: Report is immutable; revise sources to recheck",
+      "votes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x8cdcff5fabb36557d1f4f3b0b22384e50f09f985b31034fffc0dfff650dcc1ee"
+    },
+    {
+      "method": "compare-v2",
+      "hash": "0x58b0a5cc7ac16ab133896fa0cd1bf692f552d6fe4891a90264485083be462a35",
+      "expectFailure": false,
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "SUCCESS",
+      "error": null,
+      "votes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "AGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x58b0a5cc7ac16ab133896fa0cd1bf692f552d6fe4891a90264485083be462a35"
+    },
+    {
+      "method": "unauthorized-revision-rejected",
+      "hash": "0x9ac9258ce0442925d36229496ad5a75d1e8c0e3ba3374aefa7e148bc118252b4",
+      "expectFailure": true,
+      "status": "FINALIZED",
+      "phase": "failed",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x85a7c8f3EC6a5B81e865dB85038C4efC6fb9aED1",
+      "leaderOnly": false,
+      "execution": "ERROR",
+      "error": "ValueError: Only publisher may revise",
+      "votes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/transactions/0x9ac9258ce0442925d36229496ad5a75d1e8c0e3ba3374aefa7e148bc118252b4"
+    }
+  ]
+}
